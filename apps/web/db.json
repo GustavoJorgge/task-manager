@@ -1,0 +1,129 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Configurar ambiente de desenvolvimento",
+      "description": "Configurar o ambiente com Node.js, React e Tailwind CSS",
+      "dueDate": "2025-09-20",
+      "priority": "HIGH",
+      "status": "TODO",
+      "assignees": [1, 2],
+      "comments": [
+        {
+          "id": 1,
+          "userId": 1,
+          "text": "Comentario do João",
+          "createdAt": "2025-09-12T10:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "action": "created",
+          "userId": 1,
+          "timestamp": "2025-09-12T09:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Integrar API de Tarefas",
+      "description": "Integrar a API de tarefas com o frontend usando Axios",
+      "dueDate": "2025-09-25",
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "assignees": [2],
+      "comments": [
+        {
+          "id": 2,
+          "userId": 2,
+          "text": "Comentário da Maria",
+          "createdAt": "2025-09-13T11:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "id": 2,
+          "action": "created",
+          "userId": 2,
+          "timestamp": "2025-09-13T09:00:00Z"
+        },
+        {
+          "id": 3,
+          "action": "status_changed",
+          "userId": 2,
+          "timestamp": "2025-09-14T09:00:00Z",
+          "from": "TODO",
+          "to": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Setup CI/CD",
+      "description": "Configurar o ambiente de CI/CD com GitHub Actions",
+      "dueDate": "2025-09-30",
+      "priority": "LOW",
+      "status": "REVIEW",
+      "assignees": [1],
+      "comments": [],
+      "history": [
+        {
+          "id": 4,
+          "action": "created",
+          "userId": 1,
+          "timestamp": "2025-09-15T09:00:00Z"
+        },
+        {
+          "id": 5,
+          "action": "status_changed",
+          "userId": 1,
+          "timestamp": "2025-09-16T09:00:00Z",
+          "from": "IN_PROGRESS",
+          "to": "REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Implementar SSO",
+      "description": "Implementar a autenticação Single Sign-On (SSO) para a aplicação",
+      "dueDate": "2025-10-05",
+      "priority": "URGENT",
+      "status": "DONE",
+      "assignees": [1, 2],
+      "comments": [
+        {
+          "id": 3,
+          "userId": 1,
+          "text": "Finalizada!",
+          "createdAt": "2025-09-17T12:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "id": 6,
+          "action": "created",
+          "userId": 2,
+          "timestamp": "2025-09-17T09:00:00Z"
+        },
+        {
+          "id": 7,
+          "action": "status_changed",
+          "userId": 1,
+          "timestamp": "2025-09-18T09:00:00Z",
+          "from": "REVIEW",
+          "to": "DONE"
+        }
+      ]
+    },
+    {
+      "id": "a475",
+      "title": "Criar Setup DB",
+      "description": "Configurar DB",
+      "priority": "High",
+      "dueDate": "2025-09-27",
+      "status": "IN_PROGRESS"
+    }
+  ]
+}
